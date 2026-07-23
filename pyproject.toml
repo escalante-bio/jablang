@@ -3,6 +3,7 @@ name = "jablang"
 version = "0.1.0"
 description = "JAX translation of AbLang PLM"
 readme = "README.md"
+license = { text = "BSD-3-Clause" }
 requires-python = ">=3.10"
 dependencies = [
     "ablang>=0.3.1",
